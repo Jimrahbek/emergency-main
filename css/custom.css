@@ -1,0 +1,69 @@
+:root {
+  /* Colours */
+  --color-bg: #f3f4f6; /* page background /*
+
+  /* Header */
+  --color-head-bg: #1e293b;
+
+  /* Logotype */
+  --color-logotype-bg: #94a3b8;
+  --color-text-logotype: #f9fafb;
+  --font-logotype-size: 1rem;
+
+  /* Global menu */
+  --color-menu-bg: #64748b;
+  /* Links */
+  --color-link-bg: #94a3b8;
+  --color-link-hover: #fff; /* used */
+  --color-link-active: #99958f; /* used */
+  --border-radius-links: 1px;
+
+  /* Headlines og rubrik */
+  --font-h1-size: 1rem;
+  --font-sub1-size: 1rem;
+  --font-h2-size: 1rem;
+  --font-h3-size: 1rem;
+  --color-headline-bg: #94a3b8;
+  --color-headline-text-page: #f9fafb;
+
+  /* Tekst */
+  --color-text: #2f3437;
+  --color-text-inverted: #f9fafb;
+
+  /*  Marginer */
+  --margin-head-bottom: 5px;
+
+  /* Borders */
+  --border-radius: 5px;
+
+  /* Cards */
+  --color-card-bg: #ffffff;
+  --color-cta-card-bg: #a78bfa;
+  /* news-cards */
+  --color-news-bg: #ffffff;
+  --color-news-bg-inverted: #f8fafc;
+  --color-cta-newscard-bg: #a78bfa;
+  --color-cta-newscard-bg-inverted: #a78bfa;
+
+  /* Fonts */
+  --font-family-sans: ui-sans-serif;
+  /* --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700; */
+
+  /* Text sizes */
+  --logotype-size: 1rem;
+  --headline1-size: 2rem;
+  --headline2-size: 1rem;
+  --headline3-size: 1rem;
+  --bodytext-size: 1rem;
+  --cta-text-size: 1rem;
+  --followup-text-size: 1rem;
+  --form-submit-size: 1rem;
+
+  /* Infographics */
+  --color-info-bg: #676161;
+  --color-infobox-1-bg: #cfcec6;
+  --color-infobox-2-bg: #969995;
+}
