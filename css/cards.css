@@ -91,3 +91,31 @@
   content: "\2192";
   margin-left: 1rem;
 }
+
+/***** popover****/
+[popover] {
+  padding: 1rem;
+
+  button {
+    position: sticky;
+    top: 0;
+    justify-self: end;
+  }
+
+  &:popover-open {
+    display: grid;
+    margin-inline: auto;
+    top: 20%;
+    transition: 0.5s allow-discrete;
+    rotate: 360deg;
+  }
+
+  &::backdrop {
+    background: #0008;
+  }
+}
+[popover] {
+  max-height: 90vh;
+  max-width: 50ch;
+  width: 90vw;
+}

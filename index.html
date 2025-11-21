@@ -1,119 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/custom.css" />
-    <link rel="stylesheet" href="css/fonts.css" />
-    <link rel="stylesheet" href="css/general.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/burger.css" />
-    <link rel="stylesheet" href="css/cards.css" />
-    <link rel="icon" type="image/png" href="img/fav.png" />
-    <title>Emergency Site</title>
-  </head>
-  <body id="frontpage">
-    <header>
-      <nav>
-        <div id="logotype-wrapper" class="logo">
-          <a href="index.html"> LOGO-TYPE </a>
-        </div>
-        <ul class="menu">
-          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
-          <li><a class="menuItem" href="register.html">Indberet</a></li>
-        </ul>
-        <button class="burger">
-          <span class="line"></span>
-          <span class="line"></span>
-          <span class="line"></span>
-        </button>
-      </nav>
-    </header>
-    <section id="main-disclamer">
-      <div id="main-disclamer-content">
-        <img src="warning" alt="ICON" />
-        <div>
-          <h1>OVERSKRIFT</h1>
-          <p class="sub">Underrubrik</p>
-        </div>
-      </div>
-    </section>
-    <main>
-      <section id="daily">
-        <article class="daily_card">
-          <img src="" alt="teaser_img" />
-          <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
-              magnam ducimus ea, sed minima asperiores.
-            </p>
-            <a href="" class="cta_btn">Se mere</a>
-          </div>
-        </article>
-        <article class="daily_card">
-          <img src="" alt="teaser_img" />
-          <div class="daily_text">
-            <h2>Teaser</h2>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat
-              magnam ducimus ea, sed minima asperiores.
-            </p>
-            <a href="" class="cta_btn">Se mere</a>
-          </div>
-        </article>
-      </section>
-      <section id="breaking">
-        <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
-        </article>
-        <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
-        </article>
-        <article class="news_card">
-          <h3>Nyhed</h3>
-          <p>Lorem ipsum dolor sit, sed minima asperiores.</p>
-          <img src="" alt="news_img" />
-          <a class="cta_btn" href="">Læs mere</a>
-        </article>
-      </section>
-    </main>
 
-    <footer>
-      <nav class="some">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="another">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="yetanother">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-    </footer>
-    <script src="js/burger.js"></script>
-    <!-- <script src="js/main.js"></script> -->
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Emergency Site</title>
+</head>
+
+<body id="frontpage">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> <img src="img/1x/Asset 1 (1).webp" alt="logo"> </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+        <li><button id="theme-btn">Dark</button></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+  <section id="main-disclamer">
+    <div id="main-disclamer-content">
+      <img src="img/ridder_header.webp" alt="ICON" />
+      <div>
+        <h1>Ridder i Danmark</h1>
+        <p>En forvirret ridder er fundet i gågade</p>
+      </div>
+    </div>
+  </section>
+  <main>
+    <section id="daily">
+      <article class="daily_card">
+        <img src="img/ridder_teaser.webp" alt="teaser_img" />
+        <div class="daily_text">
+          <h2>Ridder fundet!</h2>
+          <p>
+            Du ser på sociale medier at ridderen er inærheded af hvor du bor. Prøv at gå udenfor og se om du kan finde
+            ham
+          </p>
+          <a href="instruction.html" class="cta_btn">Se mere</a>
+        </div>
+      </article>
+      <article class="daily_card">
+        <img src="img/forms.webp" alt="teaser_img" />
+        <div class="daily_text">
+          <h2>Ridder forms</h2>
+          <p>
+            Hvis du har set ridderen vil myndighederne gerne have mere information
+          </p>
+          <a href="register.html" class="cta_btn">Se mere</a>
+        </div>
+      </article>
+    </section>
+    <section id="breaking">
+      <article class="news_card">
+        <h3>Rygter spreder sig: Borgere har set ridder</h3>
+        <p>Flere beboere i byen fortæller nu samstemmende, at de har set skikkelser i middelalderrustning vandre rundt i
+          de tidlige
+          morgentimer.</p>
+        <button popovertarget="news_popover">Læs mere</button>
+
+        <!-- Nyheden -->
+        <div popover id="news_popover">
+          <button popovertarget="news_popover">Luk</button>
+          <h4>Rygter spreder sig: Borgere har set ridder</h4>
+          <p class="newsDate">5. APRIL 2025 KL. 20:14</p>
+          <p>Det begyndte forsigtigt. En hundelufter påstod at have hørt metallisk klirren bag sig ved søen kort efter
+            solopgang. En
+            cyklist meldte, at en “mand i jernjakke” stod midt på stien og bukkede høfligt, før han spurgte om vej til
+            “den nærmeste
+            borg”.</p>
+          <p>Siden er historierne kun blevet flere. En nattevagt fortæller, at han så en hjelmglinsende skikkelse på
+            rådhuspladsen,
+            som forsvandt bag en statue med imponerende hast, tilsyneladende uden at lave en lyd. En gruppe teenagere
+            hævder, at en
+            “ridder med fjer i hjelmen” spurgte dem, om deres bluetooth-højtaler var en form for magisk tromme.</p>
+
+        </div>
+      </article>
+
+      <article class="news_card">
+        <h3>Forvirret middelalderridder dukker op i gågaden</h3>
+        <p>Borgerne i centrum fik sig onsdag formiddag et chok og et godt grin, da en fuldt rustningsklædt ridder
+          pludselig
+          vandrede frem mellem kaffebarer og cyklister</p>
+        <button popovertarget="news_popover1">Læs mere</button>
+
+        <!-- Nyheden -->
+        <div popover id="news_popover1">
+          <button popovertarget="news_popover1">Luk</button>
+          <h4>ZOMBIEUDBRUD RAMMER EUROPAS STORBYER MYNDIGHEDER I KOLLAPS</h4>
+          <p class="newsDate">6. APRIL 2025 KL. 10:43</p>
+          <p>Det begyndte som enhver anden onsdag. Fuglene sang, butikkerne åbnede, og folk stod i kø efter deres latte.
+            Men klokken
+            10:43 blev idyllen brudt, da en mand iført skinnende og tydeligt tunge metalplader trampede ud på
+            brostenene. Med et
+            rungende “Halt, gode folk!” fik han øjeblikkeligt en halvcirkel af måbende tilskuere omkring sig.</p>
+          <p>Ridderen, der præsenterede sig som Sir Albrecht af Vestfold, forklarede høfligt, at han var “på jagt efter
+            en drage, en
+            troldmand eller i det mindste en færgestation mod øst.” Han blev dog hurtigt distraheret af en elektrisk
+            scooter, som
+            han i første omgang antog for at være “en lille dæmonisk stridsvogn”.</p>
+
+        </div>
+      </article>
+
+      <article class="news_card">
+        <h3>Den vildfarne ridder får midlertidigt ophold</h3>
+        <p>Efter gårsdagens kaotiske møder rundt i byen har den mystiske ridder nu fundet midlertidigt ly og en uventet
+          hjælper.</p>
+        <button popovertarget="news_popover2">Læs mere</button>
+
+        <!-- Nyheden -->
+        <div popover id="news_popover2">
+          <button popovertarget="news_popover2">Luk</button>
+          <h4>Den vildfarne ridder får midlertidigt ophold</h4>
+          <p class="newsDate">6. APRIL 2025 KL. 20:14</p>
+          <p>Ridderen, der kalder sig Sir Albrecht af Vestfold, blev i formiddags eskorteret til det lokale
+            kulturcenter, efter en
+            bibliotekar tilbød ham “et sted at sidde ned og falde lidt til ro”. Her har han ifølge personalet både fået
+            kaffe, et
+            tæppe og en crash course i det 21. århundrede.</p>
+          <p>Flere borgere har siden meldt sig frivilligt til at vise ham rundt, og kulturcenteret har allerede planlagt
+            et “Mød en
+            Ridder”-arrangement, hvis han bliver her længe nok.</p>
+
+        </div>
+      </article>
+    </section>
+  </main>
+
+
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/dark_mode.js"></script>
+  <!-- <script src="js/main.js"></script> -->
+</body>
+
 </html>
