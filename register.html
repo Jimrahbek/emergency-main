@@ -1,81 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/custom.css" />
-    <link rel="stylesheet" href="css/fonts.css" />
-    <link rel="stylesheet" href="css/general.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/burger.css" />
-    <link rel="stylesheet" href="css/cards.css" />
-    <link rel="stylesheet" href="css/form.css" />
-    <link rel="icon" type="image/png" href="img/fav.png" />
-    <title>Emergency Site</title>
-  </head>
-  <body id="register">
-    <header>
-      <nav>
-        <div id="logotype-wrapper" class="logo">
-          <a href="index.html"> LOGO-TYPE </a>
-        </div>
-        <ul class="menu">
-          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
-          <li><a class="menuItem" href="register.html">Indberet</a></li>
-        </ul>
-        <button class="burger">
-          <span class="line"></span>
-          <span class="line"></span>
-          <span class="line"></span>
-        </button>
-      </nav>
-    </header>
 
-    <main>
-      <h1>INDBERET</h1>
-      <section id="form-section">
-        <article id="form-info">
-          <h2>Overskrift</h2>
-          <p>Tekst</p>
-        </article>
-        <form id="webform"></form>
-      </section>
-      <section id="form-summary">
-        <h2>Summary</h2>
-        <article>
-          <p class="placeholder">Opsummering</p>
-        </article>
-      </section>
-    </main>
-    <footer>
-      <nav class="some">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="another">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="yetanother">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-    </footer>
-    <script src="js/burger.js"></script>
-    <!-- <script src="js/main.js"></script> -->
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/form.css" />
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"> <img src="img/1x/Asset 1 (1).webp" alt="logo"> </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+        <li><button id="theme-btn">Dark</button></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>INDBERET</h1>
+    <div id="form-section">
+
+      <form id="webform1">
+        <fieldset>
+          <legend>
+            <h2>Navn</h2>
+          </legend>
+          <div class="form-flex-container">
+            <div class="form-group">
+              <label for="f-name">Fornavn</label>
+              <input id="f-name" type="text">
+            </div>
+            <div class="form-group">
+              <label for="l-name">Efternavn</label>
+              <input id="l-name" type="text">
+            </div>
+          </div>
+        </fieldset>
+      </form>
+
+
+
+
+
+      <form id="webform2">
+        <fieldset>
+          <legend>
+            <h2>Kontakt oplysninger</h2>
+          </legend>
+          <div class="form-flex-container">
+            <div class="form-group">
+              <label for="e-mail">Email</label>
+              <input id="e-mail" name="e-mail" placeholder="jim@kea.dk" type="email" required>
+            </div>
+            <div class="form-group">
+              <label for="nr">Telefon nr</label>
+              <input id="nr" type="number" placeholder="11 22 33 44" name="tlf.nr" required>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+
+      <form id="webform3">
+        <fieldset>
+          <legend>
+            <h2>Vil du snakke med en ridder?</h2>
+          </legend>
+          <div class="form-flex-container">
+            <div class="form-group">
+              <label for="ja">
+                <input type="radio" id="ja" name="ridder">
+                Ja
+              </label>
+            </div>
+            <div class="form-group">
+              <label for="nej">
+                <input type="radio" id="nej" name="ridder">
+                Nej
+              </label>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+
+      <form id="webform4">
+        <fieldset>
+          <legend>
+            <h2>Hvad gjorde du på sidet?</h2>
+          </legend>
+          <div class="form-flex-container">
+            <div class="form-group">
+
+              <textarea name="besked" id="a"></textarea>
+            </div>
+
+          </div>
+
+        </fieldset>
+        <div>
+          <button id="sendBtn" type="button">Send</button>
+        </div>
+      </form>
+
+    </div>
+
+    <section id="form-summary">
+      <h2>Summary</h2>
+      <article>
+        <p class="placeholder">Opsummering</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/dark_mode.js"></script>
+  <!-- <script src="js/main.js"></script> -->
+</body>
+
 </html>
